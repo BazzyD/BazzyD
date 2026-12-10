@@ -1,4 +1,4 @@
-![Airship Defense artwork with BazzyD, game developer](./BazzyD-profile-banner.png)
+![Airship Defense artwork with BazzyD, game developer](https://github.com/BazzyD/BazzyD/blob/main/BazzyD-profile-banner.png?raw=true)
 
 <h3>Hi, I’m BazzyD — game developer and gameplay programmer.</h3>
 
