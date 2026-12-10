@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="BazzyD-profile-banner.png" alt="Airship Defense artwork with BazzyD, game developer" width="100%">
-</p>
+![Airship Defense artwork with BazzyD, game developer](./BazzyD-profile-banner.png)
 
 <h3>Hi, I’m BazzyD — game developer and gameplay programmer.</h3>
 
