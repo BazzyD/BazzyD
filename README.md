@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/BazzyD/BazzyD/main/BazzyD-profile-banner.png" alt="Airship Defense artwork with BazzyD, game developer" width="100%">
+  <img src="BazzyD-profile-banner.png" alt="Airship Defense artwork with BazzyD, game developer" width="100%">
 </p>
 
 <h3>Hi, I’m BazzyD — game developer and gameplay programmer.</h3>
