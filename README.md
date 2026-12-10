@@ -17,7 +17,7 @@ I started making games in 2012 and kept returning to it through breaks and compu
 ### Tech stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=unity,cs&amp;perline=2" alt="Unity and C#" height="48"></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=unity,cs,vscode&amp;perline=3" alt="Unity, C#, and VS Code" height="48"></a>
 </p>
 
 Open to game-development opportunities and collaboration.
